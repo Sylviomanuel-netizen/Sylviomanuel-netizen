@@ -21,11 +21,14 @@
 ![Debian](https://img.shields.io/badge/Debian-101015?style=for-the-badge&logo=debian&logoColor=E82127)
 ![Fedora](https://img.shields.io/badge/Fedora-101015?style=for-the-badge&logo=fedora&logoColor=E82127)
 ![Tails](https://img.shields.io/badge/Tails-101015?style=for-the-badge&logo=tails&logoColor=E82127)
+![Red Hat](https://img.shields.io/badge/Red_Hat-101015?style=for-the-badge&logo=redhat&logoColor=E82127)
 
 ![Bash](https://img.shields.io/badge/Bash-101015?style=for-the-badge&logo=gnubash&logoColor=E82127)
 ![tmux](https://img.shields.io/badge/tmux-101015?style=for-the-badge&logo=tmux&logoColor=E82127)
 ![Docker](https://img.shields.io/badge/Docker-101015?style=for-the-badge&logo=docker&logoColor=E82127)
 ![Python](https://img.shields.io/badge/Python-101015?style=for-the-badge&logo=python&logoColor=E82127)
+![SimpleX](https://img.shields.io/badge/SimpleX-101015?style=for-the-badge&logo=simplex&logoColor=E82127)
+![Russian Hacker](https://img.shields.io/badge/Russian_Hacker-101015?style=for-the-badge&logo=gnubash&logoColor=E82127)
 
 ![Local AI · Ollama](https://img.shields.io/badge/Local_AI_%C2%B7_Ollama-101015?style=for-the-badge&logo=ollama&logoColor=E82127)
 ![Hugging Face](https://img.shields.io/badge/Hugging_Face-101015?style=for-the-badge&logo=huggingface&logoColor=E82127)
