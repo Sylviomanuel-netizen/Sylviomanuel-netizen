@@ -29,6 +29,12 @@ I'm **Juan Favela**, an independent builder working on Linux security, Android c
 
 My approach emphasizes reproducible methods, system hardening, careful documentation, recoverability, and clear distinctions between prototypes, proposed capabilities, and measured results.
 
+## Start here
+
+- [BlackArch VM Hardening Guide](https://github.com/Sylviomanuel-netizen/BlackArch-VM-Hardening-Guide) — Run a read-only audit in a lab guest and use the checklist to record what you verified.
+- [BlackArch OPS Dotfiles](https://github.com/Sylviomanuel-netizen/BlackArch-OPS-Dotfiles) — Preview the Bash prompt and tmux appearance in isolated sessions before merging settings.
+- [GrapheneOS Installation Guide](https://github.com/Sylviomanuel-netizen/GrapheneOS-Installation-Guide) — Prepare a supported Pixel, follow the upstream installer, and verify the result.
+
 ## Selected Projects
 
 | Project | Research / development focus | Current status |
@@ -47,7 +53,7 @@ My approach emphasizes reproducible methods, system hardening, careful documenta
 | [BlackArch-Android](https://github.com/Sylviomanuel-netizen/BlackArch-Android) | Native Arch ARM chroot and encrypted storage |
 | [RestlessOS-Moto-G-2025](https://github.com/Sylviomanuel-netizen/RestlessOS-Moto-G-2025) | Device-specific Android GSI research |
 | [BlackArch-OPS-Dotfiles](https://github.com/Sylviomanuel-netizen/BlackArch-OPS-Dotfiles) | Linux desktop and terminal configuration |
-| [GrapheneOS-Installation-Guide](https://github.com/Sylviomanuel-netizen/GrapheneOS-Installation-Guide) | Official WebUSB installation walkthrough |
+| [GrapheneOS-Installation-Guide](https://github.com/Sylviomanuel-netizen/GrapheneOS-Installation-Guide) | Independent walkthrough using the official GrapheneOS WebUSB installer |
 | [GrapheneOS-Privacy-Guide](https://github.com/Sylviomanuel-netizen/GrapheneOS-Privacy-Guide.) | Mobile security and privacy education |
 | [Whonix-Installation-Guide](https://github.com/Sylviomanuel-netizen/Whonix-Installation-Guide) | Tor networking and isolated virtual machines |
 | [BlackArch-Installation-Guide](https://github.com/Sylviomanuel-netizen/BlackArch-Installation-Guide) | Native Linux installation and encrypted storage |
