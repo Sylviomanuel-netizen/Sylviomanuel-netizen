@@ -11,31 +11,31 @@
 **Linux & Cybersecurity Research · Android Privacy · Local AI Development**
 
 <p align="center">
-  <img alt="Linux" src="https://img.shields.io/badge/Linux-101015?style=for-the-badge&amp;logo=linux&amp;logoColor=E82127">
-  <img alt="BlackArch" src="https://img.shields.io/badge/BlackArch-101015?style=for-the-badge&amp;logo=archlinux&amp;logoColor=E82127">
-  <img alt="Arch Linux" src="https://img.shields.io/badge/Arch_Linux-101015?style=for-the-badge&amp;logo=archlinux&amp;logoColor=E82127">
-  <img alt="Red Hat" src="https://img.shields.io/badge/Red_Hat-101015?style=for-the-badge&amp;logo=redhat&amp;logoColor=E82127">
-  <img alt="Fedora" src="https://img.shields.io/badge/Fedora-101015?style=for-the-badge&amp;logo=fedora&amp;logoColor=E82127">
+  <img alt="Linux" src="https://img.shields.io/badge/Linux-101015?style=flat-square&amp;logo=linux&amp;logoColor=E82127">
+  <img alt="BlackArch" src="https://img.shields.io/badge/BlackArch-101015?style=flat-square&amp;logo=archlinux&amp;logoColor=E82127">
+  <img alt="Arch Linux" src="https://img.shields.io/badge/Arch_Linux-101015?style=flat-square&amp;logo=archlinux&amp;logoColor=E82127">
+  <img alt="Red Hat" src="https://img.shields.io/badge/Red_Hat-101015?style=flat-square&amp;logo=redhat&amp;logoColor=E82127">
+  <img alt="Fedora" src="https://img.shields.io/badge/Fedora-101015?style=flat-square&amp;logo=fedora&amp;logoColor=E82127">
   <br>
-  <img alt="Debian" src="https://img.shields.io/badge/Debian-101015?style=for-the-badge&amp;logo=debian&amp;logoColor=E82127">
-  <img alt="Tails" src="https://img.shields.io/badge/Tails-101015?style=for-the-badge&amp;logo=tails&amp;logoColor=E82127">
-  <img alt="Android" src="https://img.shields.io/badge/Android-101015?style=for-the-badge&amp;logo=android&amp;logoColor=E82127">
-  <img alt="GrapheneOS" src="https://img.shields.io/badge/GrapheneOS-101015?style=for-the-badge&amp;logo=grapheneos&amp;logoColor=E82127">
+  <img alt="Debian" src="https://img.shields.io/badge/Debian-101015?style=flat-square&amp;logo=debian&amp;logoColor=E82127">
+  <img alt="Tails" src="https://img.shields.io/badge/Tails-101015?style=flat-square&amp;logo=tails&amp;logoColor=E82127">
+  <img alt="Android" src="https://img.shields.io/badge/Android-101015?style=flat-square&amp;logo=android&amp;logoColor=E82127">
+  <img alt="GrapheneOS" src="https://img.shields.io/badge/GrapheneOS-101015?style=flat-square&amp;logo=grapheneos&amp;logoColor=E82127">
   <br>
-  <img alt="Bash" src="https://img.shields.io/badge/Bash-101015?style=for-the-badge&amp;logo=gnubash&amp;logoColor=E82127">
-  <img alt="tmux" src="https://img.shields.io/badge/tmux-101015?style=for-the-badge&amp;logo=tmux&amp;logoColor=E82127">
-  <img alt="Docker" src="https://img.shields.io/badge/Docker-101015?style=for-the-badge&amp;logo=docker&amp;logoColor=E82127">
-  <img alt="Python" src="https://img.shields.io/badge/Python-101015?style=for-the-badge&amp;logo=python&amp;logoColor=E82127">
+  <img alt="Bash" src="https://img.shields.io/badge/Bash-101015?style=flat-square&amp;logo=gnubash&amp;logoColor=E82127">
+  <img alt="tmux" src="https://img.shields.io/badge/tmux-101015?style=flat-square&amp;logo=tmux&amp;logoColor=E82127">
+  <img alt="Docker" src="https://img.shields.io/badge/Docker-101015?style=flat-square&amp;logo=docker&amp;logoColor=E82127">
+  <img alt="Python" src="https://img.shields.io/badge/Python-101015?style=flat-square&amp;logo=python&amp;logoColor=E82127">
   <br>
-  <img alt="Local AI · Ollama" src="https://img.shields.io/badge/Local_AI_%C2%B7_Ollama-101015?style=for-the-badge&amp;logo=ollama&amp;logoColor=E82127">
-  <img alt="Hugging Face" src="https://img.shields.io/badge/Hugging_Face-101015?style=for-the-badge&amp;logo=huggingface&amp;logoColor=E82127">
-  <img alt="Open Source" src="https://img.shields.io/badge/Open_Source-101015?style=for-the-badge&amp;logo=github&amp;logoColor=E82127">
-  <img alt="Russian Hacker" src="https://img.shields.io/badge/Russian_Hacker-101015?style=for-the-badge&amp;logo=gnubash&amp;logoColor=E82127">
+  <img alt="Local AI · Ollama" src="https://img.shields.io/badge/Local_AI_%C2%B7_Ollama-101015?style=flat-square&amp;logo=ollama&amp;logoColor=E82127">
+  <img alt="Hugging Face" src="https://img.shields.io/badge/Hugging_Face-101015?style=flat-square&amp;logo=huggingface&amp;logoColor=E82127">
+  <img alt="Open Source" src="https://img.shields.io/badge/Open_Source-101015?style=flat-square&amp;logo=github&amp;logoColor=E82127">
   <br>
-  <img alt="Privacy" src="https://img.shields.io/badge/Privacy_%26_Security-101015?style=for-the-badge&amp;logo=proton&amp;logoColor=E82127">
-  <img alt="OPSEC" src="https://img.shields.io/badge/OPSEC-101015?style=for-the-badge&amp;logo=torproject&amp;logoColor=E82127">
-  <img alt="WireGuard" src="https://img.shields.io/badge/WireGuard-101015?style=for-the-badge&amp;logo=wireguard&amp;logoColor=E82127">
-  <img alt="SimpleX" src="https://img.shields.io/badge/SimpleX-101015?style=for-the-badge&amp;logo=simplex&amp;logoColor=E82127">
+  <img alt="Privacy" src="https://img.shields.io/badge/Privacy_%26_Security-101015?style=flat-square&amp;logo=proton&amp;logoColor=E82127">
+  <img alt="OPSEC" src="https://img.shields.io/badge/OPSEC-101015?style=flat-square&amp;logo=torproject&amp;logoColor=E82127">
+  <img alt="WireGuard" src="https://img.shields.io/badge/WireGuard-101015?style=flat-square&amp;logo=wireguard&amp;logoColor=E82127">
+  <img alt="SimpleX" src="https://img.shields.io/badge/SimpleX-101015?style=flat-square&amp;logo=simplex&amp;logoColor=E82127">
+  <img alt="Favela Technologies" src="https://img.shields.io/badge/Favela_Technologies-101015?style=flat-square&amp;logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzMiAyNCI%2BPHBhdGggZmlsbD0iI0U4MjEyNyIgZD0iTTEgN2g1bDQgMmg1VjZoM3YyaDh2MWg1djJoLTV2MmgtN2wyIDZoLTRsLTItNmgtMmwtMiA0SDhsMS01LTMtMS01IDJ6Ii8%2BPC9zdmc%2B">
 </p>
 
 **Cybersecurity · Linux · Privacy · Reproducible Research**
