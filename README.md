@@ -8,7 +8,7 @@
   <img src="./assets/terminal-mark.svg" alt="" width="38" height="26">
 </p>
 
-## BLACKARCH OPS
+## ![BLACKARCH OPS](./assets/blackarch-ops-wordmark.svg)
 
 ### Juan Favela
 
