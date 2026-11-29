@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./blackarch-ops-banner.png" alt="BLACKARCH OPS — Linux security, Android privacy and local AI" width="100%">
+  <img src="./blackarch-ops-banner-hd.png.png" alt="BLACKARCH OPS — Linux security, Android privacy and local AI" width="100%">
 </p>
 
 <div align="center">
