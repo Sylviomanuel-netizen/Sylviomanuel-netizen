@@ -17,6 +17,21 @@
 ![Privacy](https://img.shields.io/badge/Privacy_%26_Security-101015?style=for-the-badge&logo=proton&logoColor=E82127)
 ![Open Source](https://img.shields.io/badge/Open_Source-101015?style=for-the-badge&logo=github&logoColor=E82127)
 
+![Arch Linux](https://img.shields.io/badge/Arch_Linux-101015?style=for-the-badge&logo=archlinux&logoColor=E82127)
+![Debian](https://img.shields.io/badge/Debian-101015?style=for-the-badge&logo=debian&logoColor=E82127)
+![Fedora](https://img.shields.io/badge/Fedora-101015?style=for-the-badge&logo=fedora&logoColor=E82127)
+![Tails](https://img.shields.io/badge/Tails-101015?style=for-the-badge&logo=tails&logoColor=E82127)
+
+![Bash](https://img.shields.io/badge/Bash-101015?style=for-the-badge&logo=gnubash&logoColor=E82127)
+![tmux](https://img.shields.io/badge/tmux-101015?style=for-the-badge&logo=tmux&logoColor=E82127)
+![Docker](https://img.shields.io/badge/Docker-101015?style=for-the-badge&logo=docker&logoColor=E82127)
+![Python](https://img.shields.io/badge/Python-101015?style=for-the-badge&logo=python&logoColor=E82127)
+
+![Local AI · Ollama](https://img.shields.io/badge/Local_AI_%C2%B7_Ollama-101015?style=for-the-badge&logo=ollama&logoColor=E82127)
+![Hugging Face](https://img.shields.io/badge/Hugging_Face-101015?style=for-the-badge&logo=huggingface&logoColor=E82127)
+![OPSEC](https://img.shields.io/badge/OPSEC-101015?style=for-the-badge&logo=torproject&logoColor=E82127)
+![WireGuard](https://img.shields.io/badge/WireGuard-101015?style=for-the-badge&logo=wireguard&logoColor=E82127)
+
 **Cybersecurity · Linux · Privacy · Reproducible Research**
 
 </div>
