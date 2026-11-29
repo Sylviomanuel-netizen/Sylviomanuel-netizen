@@ -83,4 +83,14 @@ The fundraiser is personal, **not a registered charity**. Contributions are opti
 
 ---
 
+## Visual Archive
+
+The original BLACKARCH OPS profile banner is preserved below as part of the project’s visual history.
+
+<p align="center">
+  <img src="./blackarch-ops-banner.png" alt="Original BLACKARCH OPS profile banner" width="85%">
+</p>
+
+---
+
 <div align="center"><sub>BLACKARCH OPS is an independent project identity and is not affiliated with or endorsed by BlackArch, Termux, GrapheneOS or their maintainers.</sub></div>
