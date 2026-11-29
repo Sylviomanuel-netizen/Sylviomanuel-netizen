@@ -13,6 +13,7 @@
 ![Linux](https://img.shields.io/badge/Linux-101015?style=for-the-badge&logo=linux&logoColor=E82127)
 ![BlackArch](https://img.shields.io/badge/BlackArch-101015?style=for-the-badge&logo=archlinux&logoColor=E82127)
 ![Android](https://img.shields.io/badge/Android-101015?style=for-the-badge&logo=android&logoColor=E82127)
+![GrapheneOS](https://img.shields.io/badge/GrapheneOS-101015?style=for-the-badge&logo=grapheneos&logoColor=E82127)
 ![Privacy](https://img.shields.io/badge/Privacy_%26_Security-101015?style=for-the-badge&logo=proton&logoColor=E82127)
 ![Open Source](https://img.shields.io/badge/Open_Source-101015?style=for-the-badge&logo=github&logoColor=E82127)
 
