@@ -30,6 +30,7 @@
   <img alt="Local AI · Ollama" src="https://img.shields.io/badge/Local_AI_%C2%B7_Ollama-101015?style=flat-square&amp;logo=ollama&amp;logoColor=E82127">
   <img alt="Hugging Face" src="https://img.shields.io/badge/Hugging_Face-101015?style=flat-square&amp;logo=huggingface&amp;logoColor=E82127">
   <img alt="Open Source" src="https://img.shields.io/badge/Open_Source-101015?style=flat-square&amp;logo=github&amp;logoColor=E82127">
+  <img alt="Motorola" src="https://img.shields.io/badge/Motorola-101015?style=flat-square&amp;logo=motorola&amp;logoColor=E82127">
   <br>
   <img alt="Privacy" src="https://img.shields.io/badge/Privacy_%26_Security-101015?style=flat-square&amp;logo=proton&amp;logoColor=E82127">
   <img alt="OPSEC" src="https://img.shields.io/badge/OPSEC-101015?style=flat-square&amp;logo=torproject&amp;logoColor=E82127">
