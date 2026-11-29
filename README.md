@@ -4,7 +4,11 @@
 
 <div align="center">
 
-# `>_` BLACKARCH OPS
+<p align="center">
+  <img src="./assets/terminal-mark.svg" alt="" width="38" height="26">
+</p>
+
+## BLACKARCH OPS
 
 ### Juan Favela
 
