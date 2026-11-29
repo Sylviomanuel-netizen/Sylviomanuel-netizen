@@ -51,6 +51,14 @@ My approach emphasizes reproducible methods, system hardening, careful documenta
 | [Whonix-Installation-Guide](https://github.com/Sylviomanuel-netizen/Whonix-Installation-Guide) | Tor networking and isolated virtual machines |
 | [BlackArch-Installation-Guide](https://github.com/Sylviomanuel-netizen/BlackArch-Installation-Guide) | Native Linux installation and encrypted storage |
 | [BlackArch-LUKS-Encryption](https://github.com/Sylviomanuel-netizen/BlackArch-LUKS-Encryption) | Linux disk encryption and recovery |
+| [Tails-Encrypted-Persistence](https://github.com/Sylviomanuel-netizen/Tails-Encrypted-Persistence) | Tails encrypted persistence and removable-media privacy |
+| [BlackArch-OPS-Slow-HTTP-Defense](https://github.com/Sylviomanuel-netizen/BlackArch-OPS-Slow-HTTP-Defense) | Defensive HTTP telemetry analysis |
+| [BlackArch-Monero-Installation-Guide](https://github.com/Sylviomanuel-netizen/BlackArch-Monero-Installation-Guide) | Monero installation and wallet privacy |
+| [BlackArch-VM-Hardening-Guide](https://github.com/Sylviomanuel-netizen/BlackArch-VM-Hardening-Guide) | Isolated guest VM hardening and read-only auditing |
+| [BlackArch-OPS-Traffic-Ops](https://github.com/Sylviomanuel-netizen/BlackArch-OPS-Traffic-Ops) | Controlled local HTTP performance research |
+| [BlackArch-OPS-SimpleX](https://github.com/Sylviomanuel-netizen/BlackArch-OPS-SimpleX) | Private communications and SimpleX setup |
+| [BlackArch-OPS-Hydra-Lab](https://github.com/Sylviomanuel-netizen/BlackArch-OPS-Hydra-Lab) | Defensive SSH authentication laboratory |
+| [BlackArch-OPS-Immich](https://github.com/Sylviomanuel-netizen/BlackArch-OPS-Immich) | Private self-hosted photo management |
 
 ## Tech Stack & Interests
 
