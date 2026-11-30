@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./blackarch-ops-banner-hd.png.png" alt="BLACKARCH OPS — Linux security, Android privacy and local AI" width="100%">
+  <img src="./BlackArch_SOL_Origins_GitHub_Banner_1800x600.png" alt="BLACKARCH OPS and SOL Origins — Independent AI Research, cyber security, OPSEC, Sentinel and Fortress" width="100%">
 </p>
 
 <div align="center">
