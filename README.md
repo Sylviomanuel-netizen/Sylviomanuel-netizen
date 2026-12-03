@@ -112,10 +112,6 @@ I develop and investigate privacy-conscious Linux and Android tools, reproducibl
 
 The fundraiser is personal, **not a registered charity**. Contributions are optional and do not purchase products or services.
 
-[![Support SOL Origins](https://img.shields.io/badge/Support-SOL_Origins-E82127?style=for-the-badge)](https://www.gofundme.com/f/help-build-sol-origins-independent-ai-research)
-
-[Visit the SOL Origins fundraising campaign](https://www.gofundme.com/f/help-build-sol-origins-independent-ai-research)
-
 ## Connect
 
 **GitHub:** [@Sylviomanuel-netizen](https://github.com/Sylviomanuel-netizen)
