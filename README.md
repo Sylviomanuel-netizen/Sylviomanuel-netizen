@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./BlackArch_SOL_Origins_GitHub_Banner_1800x600.png" alt="BLACKARCH OPS and SOL Origins — Independent AI Research, cyber security, OPSEC, Sentinel and Fortress" width="100%">
+  <img src="./393ddd23-8b22-4198-b924-d1eebc1492e5.png" alt="BLACKARCH OPS | SOL Origins | Independent AI Research" width="100%">
 </p>
 
 <div align="center">
